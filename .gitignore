@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+backend/venv/
+
+# Env files
+.env
+.env.*.local
+
+# Node / React Native / Expo
+node_modules/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.expo/
+.expo-shared/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+*.tsbuildinfo
+/ios
+/android
+mobile/ios/
+mobile/android/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
